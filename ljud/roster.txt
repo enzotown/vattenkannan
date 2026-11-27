@@ -1,0 +1,21 @@
+# Vattenkannan — meningar som appen säger (en per rad)
+Vattenkannan!
+Tryck på ett glas så rinner vattnet dit.
+Häll upp allt vattnet. Lika mycket i båda glasen!
+Oj, olika mycket! Häll tillbaka lite, så blir det lika.
+Tillbaka i kannan.
+Lika mycket! Bra jobbat!
+Samma mängd vatten — fast glasen ser olika ut!
+Fyra glas! Bra jobbat!
+Nu får du hälla hur mycket du vill!
+Nu är kannan tom.
+Glaset är fullt!
+Häll i det glaset som har minst.
+ett
+två
+tre
+fyra
+fem
+sex
+sju
+åtta

@@ -1,0 +1,16 @@
+{
+  "name": "Vattenkannan",
+  "short_name": "Vatten",
+  "description": "Häll upp allt vattnet från kannan så att båda glasen får lika mycket.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef7e6",
+  "theme_color": "#eef7e6",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

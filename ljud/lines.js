@@ -1,0 +1,22 @@
+window.__ROST = {
+ "Vattenkannan!": "vattenkannan-01",
+ "Tryck på ett glas så rinner vattnet dit.": "vattenkannan-02",
+ "Häll upp allt vattnet. Lika mycket i båda glasen!": "vattenkannan-03",
+ "Oj, olika mycket! Häll tillbaka lite, så blir det lika.": "vattenkannan-04",
+ "Tillbaka i kannan.": "vattenkannan-05",
+ "Lika mycket! Bra jobbat!": "vattenkannan-06",
+ "Samma mängd vatten — fast glasen ser olika ut!": "vattenkannan-07",
+ "Fyra glas! Bra jobbat!": "vattenkannan-08",
+ "Nu får du hälla hur mycket du vill!": "vattenkannan-09",
+ "Nu är kannan tom.": "vattenkannan-10",
+ "Glaset är fullt!": "vattenkannan-11",
+ "Häll i det glaset som har minst.": "vattenkannan-12",
+ "ett": "vattenkannan-13",
+ "två": "vattenkannan-14",
+ "tre": "vattenkannan-15",
+ "fyra": "vattenkannan-16",
+ "fem": "vattenkannan-17",
+ "sex": "vattenkannan-18",
+ "sju": "vattenkannan-19",
+ "åtta": "vattenkannan-20"
+};
