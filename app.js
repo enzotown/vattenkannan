@@ -541,7 +541,7 @@ function jhStrale(g) { return Math.max(10, g.h * 0.22); }
 
 /* ---------------- HUD ---------------- */
 function drawHud() {
-  text('Vattenkannan', W * 0.035, L.titleY, L.titleFs, COL.ink, 'left');
+  text('Vattenkannan', Math.max(W * 0.035, 76), L.titleY, L.titleFs, COL.ink, 'left');
   for (let i = 0; i < 4; i++) {
     const x = L.starX0 + i * L.starGap;
     const on = i < G.stars;
