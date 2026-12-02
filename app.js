@@ -220,7 +220,9 @@ function drawBakgrund() {
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 
   // sol uppe till vänster (stjärnorna sitter till höger)
-  const sx = W * 0.085, sy = H * 0.135, sr = clamp(Math.min(W, H) * 0.045, 15, 38);
+  const sr = clamp(Math.min(W, H) * 0.045, 15, 38), sy = H * 0.135;
+  // Kottens hörn (80 × 80 uppe till vänster) ska vara tomt: når glorian upp i det flyttas solen åt höger
+  const sx = sy - sr * 1.8 < 84 ? Math.max(W * 0.085, 84 + sr * 1.8) : W * 0.085;
   ctx.globalAlpha = 0.85;
   el(sx, sy, sr * 1.8, sr * 1.8, 'rgba(255,236,160,.35)');
   ctx.globalAlpha = 1;
@@ -602,7 +604,7 @@ function drawIntro() {
   // mörk toning så texten syns
   ctx.fillStyle = 'rgba(255,253,247,.80)';
   const pw = clamp(W * 0.74, 250, 580), ph = clamp(H * 0.34, 150, 250);
-  const px = W / 2 - pw / 2, py = H * 0.085;
+  const px = W / 2 - pw / 2, py = px < 84 ? Math.max(H * 0.085, 88) : H * 0.085; // nedanför Kottens hörn
   rr(px, py, pw, ph, 22); ctx.fill();
   ctx.strokeStyle = 'rgba(123,203,182,.6)'; ctx.lineWidth = 3; ctx.stroke();
 
@@ -652,7 +654,7 @@ function drawFest() {
   drawHud();
 
   const pw = clamp(W * 0.74, 250, 580), ph = clamp(H * 0.34, 150, 250);
-  const px = W / 2 - pw / 2, py = H * 0.085;
+  const px = W / 2 - pw / 2, py = px < 84 ? Math.max(H * 0.085, 88) : H * 0.085; // nedanför Kottens hörn
   rr(px, py, pw, ph, 22);
   ctx.fillStyle = 'rgba(255,253,247,.94)'; ctx.fill();
   ctx.strokeStyle = 'rgba(123,203,182,.7)'; ctx.lineWidth = 3; ctx.stroke();
