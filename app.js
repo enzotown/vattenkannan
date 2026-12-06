@@ -11,6 +11,9 @@
    Ingen förlust, ingen tidspress, ingen text att läsa — bilden och rösten bär. */
 'use strict';
 
+/* Skolappar's snippet (kotten.js from skolappar.org): rounds for a teacher's class mode */
+const report = (name, value) => window.skolappar?.event(name, value);
+
 const cv = document.getElementById('c');
 const ctx = cv.getContext('2d');
 
@@ -677,6 +680,7 @@ function nyRunda(tyst) {
   G.klar = null; G.pour = null; G.hintT = 0; G.hintV = -1; G.olikaSagd = false;
   G.screen = 'spel';
   layout();
+  report('round_start');
   if (!tyst) {
     speak(G.runda === 2 ? ROST.olikaGlas : ROST.mal, true);
     if (G.runda === 2) setTimeout(() => speak(ROST.mal), 2600);
@@ -733,6 +737,7 @@ function kollaKlar() {
   if (G.kvar === 0 && a === b && !G.klar) {
     G.klar = { t0: G.t, nasta: G.t + 2.6 };
     G.stars = Math.min(4, G.stars + 1);
+    if (!G.fri) report('round_done', G.olikaSagd ? 0 : 100);
     SND.blom();
     speak(ROST.lika, true);
     for (let k = 0; k < 26; k++) {
@@ -747,6 +752,7 @@ function kollaKlar() {
   }
   if (G.kvar === 0 && a !== b && !G.olikaSagd) {
     G.olikaSagd = true;
+    if (!G.fri) report('hint');
     SND.tryck();
     speak(ROST.olika);
     G.hintT = 0;
@@ -822,6 +828,7 @@ function update(dt) {
       if (G.kvar > 0) {
         G.hintV = a <= b ? 0 : 1;
         speak('Häll i det glaset som har minst.');
+        report('hint');
       }
       G.hintT = 0;
     } else if (G.hintT > 9 && G.hintV >= 0) {
